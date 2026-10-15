@@ -1,0 +1,10 @@
+[project]
+name = "lab1-public-mujoco"
+version = "0.1.0"
+description = "Lab 1: MuJoCo viewer and ArUco detection in simulation"
+requires-python = "==3.12.*"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mujoco>=3.3.6",
+    "opencv-python==4.14.*",
+]
