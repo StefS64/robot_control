@@ -1,0 +1,11 @@
+[project]
+name = "lab3-public-mujoco"
+version = "0.1.0"
+description = "Lab 3: MuJoCo cameras and stereo vision"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mujoco>=3.3.6",
+    "opencv-python>=5.0.0",
+    "pillow>=11.3.0",
+]
